@@ -9,6 +9,8 @@
 
 플레이: https://chewrispy.github.io/charye/
 
+**English version included.** 브라우저 언어가 한국어가 아니면 영어로 열리고, 첫 화면에서 한국어/English를 바꿀 수 있어요. 주소 끝에 `#en`(영어) 또는 `#ko`(한국어)를 붙이면 해당 언어로 바로 열려요.
+
 ## 안드로이드 앱
 
 `main`에 코드를 올리면 GitHub Actions가 안드로이드 테스트 앱(APK)을 자동으로 만들어요.
